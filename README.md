@@ -1,0 +1,3 @@
+# Paul Akinola – Growth Engineering Portfolio
+
+This is the public-safe version of my portfolio...
